@@ -248,20 +248,8 @@ Some datasets may need to be downloaded or regenerated using the data acquisitio
 - Biological validation of selected expression features.
 - Advanced biological sequence representations.
 
-## Disclaimer
-
-This project is intended for educational and exploratory research purposes.
-
-The implemented models are not intended for clinical diagnosis, treatment recommendations or medical decision-making.
-
-The project uses microarray-based gene expression data rather than raw genome sequencing data.
 
 ## Author
 
 **Ritika Dhanda**
-
-B.Tech — Computer Science and Engineering
-
-Research Interests: Artificial Intelligence, Machine Learning, Explainable AI and Computational Biology.
-
 GitHub: [ritika-dhanda](https://github.com/ritika-dhanda)
