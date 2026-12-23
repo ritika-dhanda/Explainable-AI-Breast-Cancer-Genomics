@@ -1,0 +1,7 @@
+Model,Best F1 Score,Best Parameters
+Gradient Boosting,0.9674210903168416,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 200}"
+SVM,0.9674103219883271,"{'model__C': 10, 'model__gamma': 'scale'}"
+Logistic Regression,0.9640480895915677,{'model__C': 1}
+KNN,0.9632634032634033,"{'model__n_neighbors': 3, 'model__weights': 'uniform'}"
+Random Forest,0.9552850541704228,"{'max_depth': 5, 'min_samples_split': 2, 'n_estimators': 100}"
+Decision Tree,0.8961838768798172,"{'max_depth': 10, 'min_samples_split': 2}"

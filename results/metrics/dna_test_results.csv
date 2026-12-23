@@ -1,0 +1,2 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1
+Position-Aware Logistic Regression,0.9384359400998337,0.923984137406718,0.9350680002640787,0.929300537923826
